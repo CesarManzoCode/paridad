@@ -11,6 +11,17 @@ Lo que paridad quiere demostrar se mide con herramientas externas, no con opinio
 - Registro de decisiones (problema, alternativas, solución y seguimiento): [`vault/DECISION-LOG.md`](vault/DECISION-LOG.md)
 - Cómo contribuir: [`CONTRIBUTING.md`](CONTRIBUTING.md)
 
+<table>
+  <tr>
+    <td width="38%"><img src=".github/media/paridad-docs.webp" alt="La página de documentación generada del recurso emails: la lista de operaciones y emails/cancel con sus ejemplos en TypeScript y Python." width="100%"></td>
+    <td width="62%"><img src=".github/media/paridad-superficies.webp" alt="144 operaciones por 5 superficies, TypeScript, Python, Go, CLI y MCP: peticiones comparadas, ninguna distinta." width="100%"></td>
+  </tr>
+  <tr>
+    <td><sub><code>docs/emails.html</code> tal como se genera, renderizado en Chromium.</sub></td>
+    <td><sub>Las peticiones de las cinco superficies, comparadas por operación. Imagen del <a href="https://cesarmanzo-portafolio.vercel.app/projects/paridad">portafolio</a>.</sub></td>
+  </tr>
+</table>
+
 ## Estado
 
 | Fase | Contenido | Estado |
